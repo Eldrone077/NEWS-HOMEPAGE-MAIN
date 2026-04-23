@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: white;
+}
+body{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.Page{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1500px;
+}
+.logo{
+    width: 70px;
+    height: 40px;
+}
+.Access{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.Access-b{
+    color: black;
+    text-decoration: none;
+    font-weight: 400px;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+}
+.Access-b:active{
+    color: darkorange;
+}
+.Body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    padding-bottom: 30px;
+}
+main{
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.left{
+    display: flex;
+    justify-content: center;
+    justify-items: left;
+    flex-direction: column;
+    width: 800px;
+    gap: 30px;
+}
+img{
+    width: 800px;
+    height: 370px;
+}
+.Write-up{
+    display: flex;
+    padding: 0;
+    justify-content: center;
+    gap: 100px;
+}
+h1{
+    font-size: 60px;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    justify-items: left;
+    width: fit-content;
+}
+.Left-write-up{
+    display: flex;
+    justify-items: left;
+    flex-direction: column;
+    width: 750px;
+    height: auto;
+    gap: 50px;
+}
+.first-paragraph{
+    font-size: 22px;
+    font-family: "Inter", sans-serif;
+    justify-items: left;
+    width: fit-content;
+}
+button{
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    border: none;
+    color: black;
+    width: 150px;
+    height: 40px;
+    padding: 0;
+    background-color: rgb(217, 30, 30);
+}
+.Beside{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: fit-content;
+    height: auto;
+    background-color: black;
+    padding: 20px;
+    gap: 50px;
+
+}
+.New{
+    color: rgb(255, 150, 0);
+    background-color: black;
+    font-family: "Inter", sans-serif;
+}
+.paragraph{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: left;
+    flex-direction: column;
+    height: 80px;
+    gap: 20px;
+    background-color: black;
+}
+hr{
+    height: 1px;
+    background-color: white;
+    border: none;
+}
+.Access-c{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    font-size: 25px;
+    font-weight: 700px;
+    font-family: "Inter", sans-serif;
+}
+.Access-c:active{
+    color: rgb(255, 150, 0);
+}
+.second-paragraph{
+    color: white;
+    background-color: black;
+    font-family: "Inter", sans-serif;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 1223px;
+    height: fit-content;
+}
+.sec{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 600px;
+    height: fit-content;
+}
+.sec-pics{
+    height: 182px;
+    width: 128px;
+}
+.sec-writing{
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter", sans-serif;
+    gap: 20px;
+    padding-left: 10px;
+}
+.sec-num{
+    font-size: 35px;
+    color: rgb(255, 80, 0);
+    background-color: white;
+    font-family: "Inter", sans-serif;
+}
+.sec-head{
+    text-decoration: none;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    color: black;
+    background-color: white;
+}
+.sec-head:active{
+    color: rgb(255, 80, 0);
+}
+.sec-para{
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+}
